@@ -181,3 +181,8 @@ The full original design spec lives at `docs/superpowers/specs/2026-05-15-vision
 ## Tech stack
 
 Swift 6 · AppKit · SwiftUI · Metal 4 · MetalKit · MetalPerformanceShaders · AVFoundation · CoreVideo · Vision · CoreML · CoreText · AVSpeechSynthesizer · `xcodegen` · `git-lfs` · `coremltools` · `ultralytics`
+
+## Apple signing
+
+Build and test on Grogu. Use team `UC9R3P8ZUU` for approved releases there.
+This prototype keeps its unsigned build settings. A team ID alone does not authorize distribution.
